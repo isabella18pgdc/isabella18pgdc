@@ -63,6 +63,7 @@ Basics: `VPN` · `LGPD` · `ISO 27001` · `COBIT`
 </p>
 <p align="center">
   <a href="https://github.com/isabella18pgdc/fila-impressora-c"><img src="assets/projects/fila-impressora-c-en.png" alt="fila-impressora-c" width="49%"></a>
+  <a href="https://github.com/isabella18pgdc/brute-force-medusa"><img src="assets/projects/brute-force-medusa-en.png" alt="brute-force-medusa" width="49%"></a>
 </p>
 
 <details>
@@ -88,6 +89,16 @@ Basics: `VPN` · `LGPD` · `ISO 27001` · `COBIT`
 
 - Data Structures I assignment at UFPR, done in pairs
 - Print requests read from a text file into queues linked by priority
+
+</details>
+
+<details>
+<summary><b>brute-force-medusa</b> · details</summary>
+
+- SSH brute-force attack with Medusa from Kali against the Ubuntu Server in my home lab
+- A weak password was found in about 20 seconds; I then turned on fail2ban, which banned the attacker's IP after 3 tries
+- A strong password made the dictionary attack find nothing
+- Everything in an isolated host-only network, against my own VM
 
 </details>
 

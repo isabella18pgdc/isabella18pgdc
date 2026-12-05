@@ -63,6 +63,7 @@ Noções: `VPN` · `LGPD` · `ISO 27001` · `COBIT`
 </p>
 <p align="center">
   <a href="https://github.com/isabella18pgdc/fila-impressora-c"><img src="assets/projects/fila-impressora-c-pt.png" alt="fila-impressora-c" width="49%"></a>
+  <a href="https://github.com/isabella18pgdc/brute-force-medusa"><img src="assets/projects/brute-force-medusa-pt.png" alt="brute-force-medusa" width="49%"></a>
 </p>
 
 <details>
@@ -88,6 +89,16 @@ Noções: `VPN` · `LGPD` · `ISO 27001` · `COBIT`
 
 - Trabalho de Estrutura de Dados I na UFPR, feito em dupla
 - Pedidos de impressão lidos de um arquivo de texto para filas encadeadas por prioridade
+
+</details>
+
+<details>
+<summary><b>brute-force-medusa</b> · detalhes</summary>
+
+- Ataque de força bruta por SSH com o Medusa, do Kali contra o Ubuntu Server do meu home lab
+- A senha fraca foi achada em cerca de 20 segundos; depois liguei o fail2ban, que baniu o IP do atacante na 3ª tentativa
+- Com uma senha forte, o ataque de dicionário não achou nada
+- Tudo numa rede isolada host-only, contra uma VM minha
 
 </details>
 

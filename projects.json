@@ -1,0 +1,102 @@
+[
+  {
+    "name": "homelab-firewall",
+    "icon": "opnsense",
+    "repo": "https://github.com/isabella18pgdc/homelab-firewall",
+    "en": {
+      "kind": "HOME LAB · NETWORK SECURITY",
+      "desc": "Ubuntu Server protected by an OPNsense firewall in VirtualBox, with two segmented networks, DHCP and filtering rules.",
+      "tags": ["VirtualBox", "OPNsense", "Ubuntu Server", "DHCP"],
+      "details": [
+        "OPNsense firewall protecting an Ubuntu Server inside VirtualBox",
+        "Two networks: a host-only one to manage the firewall and an isolated internal network (LAB-LAN), where the server only talks through the firewall",
+        "Interfaces, static IP on the LAN, DHCP server and filtering rules, with connectivity tests between the machines",
+        "Every step documented in Markdown, with screenshots"
+      ]
+    },
+    "pt": {
+      "kind": "HOME LAB · SEGURANÇA DE REDES",
+      "desc": "Ubuntu Server protegido por um firewall OPNsense no VirtualBox, com duas redes segmentadas, DHCP e regras de filtragem.",
+      "tags": ["VirtualBox", "OPNsense", "Ubuntu Server", "DHCP"],
+      "details": [
+        "Firewall OPNsense protegendo um Ubuntu Server dentro do VirtualBox",
+        "Duas redes: uma host-only para administrar o firewall e uma rede interna isolada (LAB-LAN), em que o servidor só se comunica passando pelo firewall",
+        "Interfaces, IP estático na LAN, servidor DHCP e regras de filtragem, com testes de conectividade entre as máquinas",
+        "Cada etapa documentada em Markdown, com prints"
+      ]
+    }
+  },
+  {
+    "name": "wireshark-port-scan",
+    "icon": "wireshark",
+    "repo": "https://github.com/isabella18pgdc/wireshark-port-scan",
+    "en": {
+      "kind": "TRAFFIC ANALYSIS",
+      "desc": "Traffic captures inside my home lab and identification of an nmap SYN scan pattern.",
+      "tags": ["Wireshark", "nmap", "SSH", "OPNsense"],
+      "details": [
+        "Traffic captures in Wireshark inside the home lab, with SSH access to the server",
+        "Port scan simulated with nmap and the scan pattern identified in the captures"
+      ]
+    },
+    "pt": {
+      "kind": "ANÁLISE DE TRÁFEGO",
+      "desc": "Capturas de tráfego dentro do meu home lab e identificação do padrão de um SYN scan do nmap.",
+      "tags": ["Wireshark", "nmap", "SSH", "OPNsense"],
+      "details": [
+        "Capturas de tráfego no Wireshark dentro do home lab, com acesso ao servidor por SSH",
+        "Port scan simulado com nmap e o padrão do scan identificado nas capturas"
+      ]
+    }
+  },
+  {
+    "name": "fila-impressora-c",
+    "icon": "c",
+    "repo": "https://github.com/isabella18pgdc/fila-impressora-c",
+    "en": {
+      "kind": "DATA STRUCTURES · C",
+      "desc": "Shared printer simulation with priority queues built on linked lists.",
+      "tags": ["C", "Linked lists", "Queues"],
+      "details": [
+        "Data Structures I assignment at UFPR, done in pairs",
+        "Print requests read from a text file into queues linked by priority"
+      ]
+    },
+    "pt": {
+      "kind": "ESTRUTURA DE DADOS · C",
+      "desc": "Simulação de impressora compartilhada com filas de prioridade em listas encadeadas.",
+      "tags": ["C", "Listas encadeadas", "Filas"],
+      "details": [
+        "Trabalho de Estrutura de Dados I na UFPR, feito em dupla",
+        "Pedidos de impressão lidos de um arquivo de texto para filas encadeadas por prioridade"
+      ]
+    }
+  },
+  {
+    "name": "brute-force-medusa",
+    "icon": "kalilinux",
+    "repo": "https://github.com/isabella18pgdc/brute-force-medusa",
+    "en": {
+      "kind": "NETWORK SECURITY · BRUTE FORCE",
+      "desc": "SSH brute-force attack with Medusa on Kali, blocked with fail2ban, in an isolated home lab.",
+      "tags": ["Kali", "Medusa", "SSH", "fail2ban"],
+      "details": [
+        "SSH brute-force attack with Medusa from Kali against the Ubuntu Server in my home lab",
+        "A weak password was found in about 20 seconds; I then turned on fail2ban, which banned the attacker's IP after 3 tries",
+        "A strong password made the dictionary attack find nothing",
+        "Everything in an isolated host-only network, against my own VM"
+      ]
+    },
+    "pt": {
+      "kind": "SEGURANÇA DE REDES · FORÇA BRUTA",
+      "desc": "Ataque de força bruta por SSH com Medusa no Kali, bloqueado com fail2ban, num home lab isolado.",
+      "tags": ["Kali", "Medusa", "SSH", "fail2ban"],
+      "details": [
+        "Ataque de força bruta por SSH com o Medusa, do Kali contra o Ubuntu Server do meu home lab",
+        "A senha fraca foi achada em cerca de 20 segundos; depois liguei o fail2ban, que baniu o IP do atacante na 3ª tentativa",
+        "Com uma senha forte, o ataque de dicionário não achou nada",
+        "Tudo numa rede isolada host-only, contra uma VM minha"
+      ]
+    }
+  }
+]
