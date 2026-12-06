@@ -65,6 +65,9 @@ Basics: `VPN` · `LGPD` · `ISO 27001` · `COBIT`
   <a href="https://github.com/isabella18pgdc/fila-impressora-c"><img src="assets/projects/fila-impressora-c-en.png" alt="fila-impressora-c" width="49%"></a>
   <a href="https://github.com/isabella18pgdc/brute-force-medusa"><img src="assets/projects/brute-force-medusa-en.png" alt="brute-force-medusa" width="49%"></a>
 </p>
+<p align="center">
+  <a href="https://github.com/isabella18pgdc/malware-defense-lab"><img src="assets/projects/malware-defense-lab-en.png" alt="malware-defense-lab" width="49%"></a>
+</p>
 
 <details>
 <summary><b>homelab-firewall</b> · details</summary>
@@ -99,6 +102,16 @@ Basics: `VPN` · `LGPD` · `ISO 27001` · `COBIT`
 - A weak password was found in about 20 seconds; I then turned on fail2ban, which banned the attacker's IP after 3 tries
 - A strong password made the dictionary attack find nothing
 - Everything in an isolated host-only network, against my own VM
+
+</details>
+
+<details>
+<summary><b>malware-defense-lab</b> · details</summary>
+
+- Studied two simple malware samples, a keylogger and a ransomware, running both in an isolated environment to see how they behave
+- Wrote two Python detectors: one checks the Windows registry Run keys, the Startup folder and running processes; the other watches a folder and alerts when many files change in a short time
+- The keylogger detector also flags some false positives, like the Python process running it, which shows why real detection needs more context than a simple heuristic
+- Everything done in my own lab for educational purposes; only the defense code is in the repository, not the malware itself
 
 </details>
 

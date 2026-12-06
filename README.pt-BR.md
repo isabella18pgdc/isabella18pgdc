@@ -65,6 +65,9 @@ Noções: `VPN` · `LGPD` · `ISO 27001` · `COBIT`
   <a href="https://github.com/isabella18pgdc/fila-impressora-c"><img src="assets/projects/fila-impressora-c-pt.png" alt="fila-impressora-c" width="49%"></a>
   <a href="https://github.com/isabella18pgdc/brute-force-medusa"><img src="assets/projects/brute-force-medusa-pt.png" alt="brute-force-medusa" width="49%"></a>
 </p>
+<p align="center">
+  <a href="https://github.com/isabella18pgdc/malware-defense-lab"><img src="assets/projects/malware-defense-lab-pt.png" alt="malware-defense-lab" width="49%"></a>
+</p>
 
 <details>
 <summary><b>homelab-firewall</b> · detalhes</summary>
@@ -99,6 +102,16 @@ Noções: `VPN` · `LGPD` · `ISO 27001` · `COBIT`
 - A senha fraca foi achada em cerca de 20 segundos; depois liguei o fail2ban, que baniu o IP do atacante na 3ª tentativa
 - Com uma senha forte, o ataque de dicionário não achou nada
 - Tudo numa rede isolada host-only, contra uma VM minha
+
+</details>
+
+<details>
+<summary><b>malware-defense-lab</b> · detalhes</summary>
+
+- Estudei dois malwares simples, um keylogger e um ransomware, rodando os dois num ambiente isolado só pra ver o comportamento
+- Escrevi dois detectores em Python: um verifica as chaves Run do registro do Windows, a pasta Startup e os processos; o outro vigia uma pasta e alerta quando muitos arquivos são alterados em pouco tempo
+- O detector de keylogger também marca alguns falsos positivos, como o próprio Python que está rodando ele, o que mostra na prática por que detecção de verdade precisa de mais contexto que uma heurística simples
+- Tudo feito no meu laboratório, com finalidade educacional; o código dos malwares não está no repositório, só a parte de defesa
 
 </details>
 

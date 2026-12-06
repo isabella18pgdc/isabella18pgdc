@@ -98,5 +98,32 @@
         "Tudo numa rede isolada host-only, contra uma VM minha"
       ]
     }
+  },
+  {
+    "name": "malware-defense-lab",
+    "icon": "kalilinux",
+    "repo": "https://github.com/isabella18pgdc/malware-defense-lab",
+    "en": {
+      "kind": "MALWARE ANALYSIS · DETECTION",
+      "desc": "Malware simulation and detection (keylogger and ransomware) in Python.",
+      "tags": ["Python", "Kali Linux", "VirtualBox", "Windows"],
+      "details": [
+        "Studied two simple malware samples, a keylogger and a ransomware, running both in an isolated environment to see how they behave",
+        "Wrote two Python detectors: one checks the Windows registry Run keys, the Startup folder and running processes; the other watches a folder and alerts when many files change in a short time",
+        "The keylogger detector also flags some false positives, like the Python process running it, which shows why real detection needs more context than a simple heuristic",
+        "Everything done in my own lab for educational purposes; only the defense code is in the repository, not the malware itself"
+      ]
+    },
+    "pt": {
+      "kind": "ANÁLISE DE MALWARE · DETECÇÃO",
+      "desc": "Simulação e detecção de malware (keylogger e ransomware) em Python.",
+      "tags": ["Python", "Kali Linux", "VirtualBox", "Windows"],
+      "details": [
+        "Estudei dois malwares simples, um keylogger e um ransomware, rodando os dois num ambiente isolado só pra ver o comportamento",
+        "Escrevi dois detectores em Python: um verifica as chaves Run do registro do Windows, a pasta Startup e os processos; o outro vigia uma pasta e alerta quando muitos arquivos são alterados em pouco tempo",
+        "O detector de keylogger também marca alguns falsos positivos, como o próprio Python que está rodando ele, o que mostra na prática por que detecção de verdade precisa de mais contexto que uma heurística simples",
+        "Tudo feito no meu laboratório, com finalidade educacional; o código dos malwares não está no repositório, só a parte de defesa"
+      ]
+    }
   }
 ]
