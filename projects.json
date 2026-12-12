@@ -125,5 +125,32 @@
         "Tudo feito no meu laboratório, com finalidade educacional; o código dos malwares não está no repositório, só a parte de defesa"
       ]
     }
+  },
+  {
+    "name": "guardai-agent",
+    "icon": "owasp",
+    "repo": "https://github.com/isabella18pgdc/guardai-agent",
+    "en": {
+      "kind": "APPSEC · AI AGENT",
+      "desc": "Defensive security mentor built on the DIO Agent and run in Hermes, tested with a SQL injection login.",
+      "tags": ["Hermes Agent", "Python", "SQLite", "OWASP"],
+      "details": [
+        "DIO challenge: I turned the DIO Agent, a study agent made only of Markdown files, into a defensive security mentor and ran it in Hermes Agent",
+        "Wrote a vulnerability analysis skill, a security knowledge file and a new persona section, all linked in AGENTS.md",
+        "Tested it with a Python login vulnerable to SQL injection: the agent found the flaw, I fixed it with a parameterized query and it confirmed the fix",
+        "Improvement I chose: the agent always rates risk in the same table, with impact, probability and severity"
+      ]
+    },
+    "pt": {
+      "kind": "APPSEC · AGENTE DE IA",
+      "desc": "Mentor de segurança defensiva feito sobre o DIO Agent e rodado no Hermes, testado com um login com SQL injection.",
+      "tags": ["Hermes Agent", "Python", "SQLite", "OWASP"],
+      "details": [
+        "Desafio da DIO: transformei o DIO Agent, um agente de estudos feito só com arquivos Markdown, num mentor de segurança defensiva e rodei no Hermes Agent",
+        "Escrevi uma skill de análise de vulnerabilidades, uma base de conhecimento de segurança e uma seção nova na persona, tudo ligado no AGENTS.md",
+        "Testei com um login em Python vulnerável a SQL injection: o agente achou a falha, eu corrigi com consulta parametrizada e ele confirmou a correção",
+        "A melhoria que escolhi: o agente avalia o risco sempre na mesma tabela, com impacto, probabilidade e severidade"
+      ]
+    }
   }
 ]

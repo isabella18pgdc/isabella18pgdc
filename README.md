@@ -67,6 +67,7 @@ Basics: `VPN` · `LGPD` · `ISO 27001` · `COBIT`
 </p>
 <p align="center">
   <a href="https://github.com/isabella18pgdc/malware-defense-lab"><img src="assets/projects/malware-defense-lab-en.png" alt="malware-defense-lab" width="49%"></a>
+  <a href="https://github.com/isabella18pgdc/guardai-agent"><img src="assets/projects/guardai-agent-en.png" alt="guardai-agent" width="49%"></a>
 </p>
 
 <details>
@@ -112,6 +113,16 @@ Basics: `VPN` · `LGPD` · `ISO 27001` · `COBIT`
 - Wrote two Python detectors: one checks the Windows registry Run keys, the Startup folder and running processes; the other watches a folder and alerts when many files change in a short time
 - The keylogger detector also flags some false positives, like the Python process running it, which shows why real detection needs more context than a simple heuristic
 - Everything done in my own lab for educational purposes; only the defense code is in the repository, not the malware itself
+
+</details>
+
+<details>
+<summary><b>guardai-agent</b> · details</summary>
+
+- DIO challenge: I turned the DIO Agent, a study agent made only of Markdown files, into a defensive security mentor and ran it in Hermes Agent
+- Wrote a vulnerability analysis skill, a security knowledge file and a new persona section, all linked in AGENTS.md
+- Tested it with a Python login vulnerable to SQL injection: the agent found the flaw, I fixed it with a parameterized query and it confirmed the fix
+- Improvement I chose: the agent always rates risk in the same table, with impact, probability and severity
 
 </details>
 
